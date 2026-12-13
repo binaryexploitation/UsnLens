@@ -1,0 +1,9 @@
+# build output
+build*/
+out/
+.vs/
+CMakeUserPresets.json
+
+# scans and exports can contain private paths
+*.usnlens
+*.csv
