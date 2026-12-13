@@ -1,5 +1,10 @@
 # UsnLens
 
+[![Latest release](https://img.shields.io/github/v/release/binaryexploitation/UsnLens)](https://github.com/binaryexploitation/UsnLens/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/binaryexploitation/UsnLens)](LICENSE)
+![Platform: Windows 10/11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
+![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C)
+
 **See what happened on an NTFS drive: every file and folder that was created, deleted, renamed or modified — even files that no longer exist.**
 
 UsnLens is a fast, read-only Windows viewer for the NTFS change journal (the *USN journal*). Windows keeps this journal on every NTFS volume; UsnLens reads it, rebuilds full paths (including folders that were deleted), and lets you sort, filter, search and export hundreds of thousands of events instantly.
